@@ -1,0 +1,9 @@
+basePath: /api/v1
+host: localhost:8080
+info:
+  contact: {}
+  description: REST API для управления подписками пользователей
+  title: Subscription Aggregator API
+  version: "1.0"
+paths: {}
+swagger: "2.0"
